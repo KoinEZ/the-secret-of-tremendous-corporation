@@ -1,2 +1,24 @@
-# the-secret-of-tremendous-corporation
-Русификатор The Secret of Tremendous Corporation
+# Русификатор The Secret of Tremendous Corporation
+
+Бесплатный сатирический квест про разработку игр. Русский добавлен отдельным языком через восстановленный лаунчер; в роликах есть русские субтитры.
+
+Автор: KoinEZ. Все переводы бесплатны и распространяются для личного некоммерческого использования.
+
+## Скачать
+
+[TSoTC_RU.zip](https://github.com/KoinEZ/the-secret-of-tremendous-corporation/releases/download/translation/TSoTC_RU.zip)
+
+## Установка
+
+1. Распакуйте архив в папку игры с заменой файлов, сохранив подпапку portable.
+2. В лаунчере игры выберите русский язык.
+
+Русская и английская версии используют отдельные слоты сохранений. Английский прогресс автоматически не переносится в русскую версию.
+
+## Ссылки
+
+- [Игра в Steam](https://store.steampowered.com/app/380140/)
+- [Оригинальная публикация на Boosty](https://boosty.to/koinez/posts/42d1a7ac-269f-47df-90fc-db6c094e06c3)
+- [Каталог переводов](https://ruversion.ru/)
+
+![Кадр с русским переводом](screenshot.jpg)
